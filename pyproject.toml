@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "urirun-connector-ocr"
-version = "0.1.0"
+version = "0.1.1"
 description = "OCR and document text connector for ifuri and urirun"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -14,6 +14,11 @@ dependencies = ["urirun>=0.4.14"]
 
 [project.optional-dependencies]
 smartcrop = ["urirun-connector-smart-crop"]
+# Vision backends — pip install is the primary path; the ~/github source-checkout
+# discovery (URI_OCR_SOURCE_PATHS) remains a dev-machine fallback only.
+imgl = ["imgl>=0.7"]                              # screenshot OCR + UI boxes (semcod/imgl)
+img2nl = ["img2nl>=0.1.8"]                        # image analysis / scene description (wronai/img2nl)
+vision = ["imgl>=0.7", "img2nl>=0.1.8"]
 test = ["pytest>=8", "Pillow>=10"]
 
 [project.scripts]
