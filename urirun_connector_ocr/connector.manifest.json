@@ -39,6 +39,7 @@
   },
   "routes": [
     "ocr://host/backend/query/probe",
+    "ocr://host/doctor/query/report",
     "ocr://host/document/query/batch",
     "ocr://host/document/query/text",
     "ocr://host/document/query/text_from_uri",

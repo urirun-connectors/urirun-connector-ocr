@@ -29,7 +29,8 @@ ROUTE_TEXT_FROM_URI = "ocr://host/document/query/text_from_uri"
 ROUTE_BATCH = "ocr://host/document/query/batch"
 ROUTE_IMAGE = "ocr://host/image/query/text"
 ROUTE_LATEST = "ocr://host/image/latest/query/text"
-ALL_ROUTES = {ROUTE_PROBE, ROUTE_DOCUMENT, ROUTE_TEXT_FROM_URI, ROUTE_BATCH, ROUTE_IMAGE, ROUTE_LATEST}
+ROUTE_DOCTOR = "ocr://host/doctor/query/report"
+ALL_ROUTES = {ROUTE_PROBE, ROUTE_DOCUMENT, ROUTE_TEXT_FROM_URI, ROUTE_BATCH, ROUTE_IMAGE, ROUTE_LATEST, ROUTE_DOCTOR}
 
 
 def test_probe_returns_tools_and_modules() -> None:
