@@ -1,0 +1,98 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:66cb876a464bf38982c5adf22724322e3713635cceb40866b663deb05ac0997e",
+      "effects": [
+        "read"
+      ],
+      "id": "ocr://host/backend/query/probe",
+      "scheme": "ocr",
+      "source_id": "OCR_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ocr/connector.manifest.json",
+      "uri": "ocr://host/backend/query/probe"
+    },
+    {
+      "content_sha256": "sha256:66cb876a464bf38982c5adf22724322e3713635cceb40866b663deb05ac0997e",
+      "effects": [
+        "read"
+      ],
+      "id": "ocr://host/doctor/query/report",
+      "scheme": "ocr",
+      "source_id": "OCR_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ocr/connector.manifest.json",
+      "uri": "ocr://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:66cb876a464bf38982c5adf22724322e3713635cceb40866b663deb05ac0997e",
+      "effects": [
+        "read"
+      ],
+      "id": "ocr://host/document/query/batch",
+      "scheme": "ocr",
+      "source_id": "OCR_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ocr/connector.manifest.json",
+      "uri": "ocr://host/document/query/batch"
+    },
+    {
+      "content_sha256": "sha256:66cb876a464bf38982c5adf22724322e3713635cceb40866b663deb05ac0997e",
+      "effects": [
+        "read"
+      ],
+      "id": "ocr://host/document/query/text",
+      "scheme": "ocr",
+      "source_id": "OCR_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ocr/connector.manifest.json",
+      "uri": "ocr://host/document/query/text"
+    },
+    {
+      "content_sha256": "sha256:66cb876a464bf38982c5adf22724322e3713635cceb40866b663deb05ac0997e",
+      "effects": [
+        "read"
+      ],
+      "id": "ocr://host/document/query/text_from_uri",
+      "scheme": "ocr",
+      "source_id": "OCR_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ocr/connector.manifest.json",
+      "uri": "ocr://host/document/query/text_from_uri"
+    },
+    {
+      "content_sha256": "sha256:66cb876a464bf38982c5adf22724322e3713635cceb40866b663deb05ac0997e",
+      "effects": [
+        "read"
+      ],
+      "id": "ocr://host/image/latest/query/text",
+      "scheme": "ocr",
+      "source_id": "OCR_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ocr/connector.manifest.json",
+      "uri": "ocr://host/image/latest/query/text"
+    },
+    {
+      "content_sha256": "sha256:66cb876a464bf38982c5adf22724322e3713635cceb40866b663deb05ac0997e",
+      "effects": [
+        "read"
+      ],
+      "id": "ocr://host/image/query/text",
+      "scheme": "ocr",
+      "source_id": "OCR_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_ocr/connector.manifest.json",
+      "uri": "ocr://host/image/query/text"
+    }
+  ],
+  "entry_count": 7,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "OCR_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_ocr/connector.registry.policy",
+  "spec_sha256": "sha256:12648957de5d225819a294d7c7cee1df59966f86e6b72e4fee17a06cf44a4f1f",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

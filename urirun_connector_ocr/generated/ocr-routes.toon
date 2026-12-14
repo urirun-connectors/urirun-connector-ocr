@@ -1,0 +1,9 @@
+# wellmanifest.registry/toon@1 projection=OCR_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[7]{id,uri,source_kind,effects}:
+  ocr://host/backend/query/probe,ocr://host/backend/query/probe,connector,read
+  ocr://host/doctor/query/report,ocr://host/doctor/query/report,connector,read
+  ocr://host/document/query/batch,ocr://host/document/query/batch,connector,read
+  ocr://host/document/query/text,ocr://host/document/query/text,connector,read
+  ocr://host/document/query/text_from_uri,ocr://host/document/query/text_from_uri,connector,read
+  ocr://host/image/latest/query/text,ocr://host/image/latest/query/text,connector,read
+  ocr://host/image/query/text,ocr://host/image/query/text,connector,read
